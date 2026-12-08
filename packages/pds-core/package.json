@@ -16,11 +16,11 @@
     "backfill:email-confirmed:dev": "tsx src/backfill-email-confirmed.ts"
   },
   "dependencies": {
-    "@atproto/crypto": "^0.4.5",
-    "@atproto/oauth-provider": "0.27.3",
-    "@atproto/oauth-provider-ui": "0.11.2",
-    "@atproto/pds": "0.5.66",
-    "@atproto/syntax": "^0.7.2",
+    "@atproto/crypto": "^0.5.9",
+    "@atproto/oauth-provider": "0.29.0",
+    "@atproto/oauth-provider-ui": "0.11.5",
+    "@atproto/pds": "0.6.4",
+    "@atproto/syntax": "^0.8.0",
     "@certified-app/shared": "workspace:*",
     "@did-plc/lib": "^0.0.4",
     "dotenv": "^16.3.1",
